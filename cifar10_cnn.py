@@ -216,7 +216,7 @@ basic_acc = results['Basic CNN (SGD)']['test_acc']
 improvement = (best_result['test_acc'] - basic_acc) * 100
 print(f"\n Cải thiện so với Basic: +{improvement:.2f}%")
 
-print(f"\n💡 Lý do:")
+print(f"\n Lý do:")
 print("   1. Batch Normalization: Tăng tốc hội tụ")
 print("   2. Dropout: Giảm overfitting")
 print("   3. Adam: Hội tụ nhanh và ổn định")
